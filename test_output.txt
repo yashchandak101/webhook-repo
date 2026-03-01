@@ -1,0 +1,5 @@
+Testing Flask app creation...
+✓ Flask imported
+✓ create_app imported
+✓ Flask app created successfully
+Test completed!
